@@ -14,6 +14,9 @@
       services = {
         ollama."ollama1" = {
           enable = true;
+          environment = {
+            OLLAMA_CONTEXT_LENGTH = "32768";
+          };
         };
 
       };
